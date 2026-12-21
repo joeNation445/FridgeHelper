@@ -1,0 +1,10 @@
+{
+  "name": "fridge-helper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "INST377 solo final project: recipe discovery and favorites",
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {"build": "node scripts/build.js", "start": "node index.js", "dev": "npm run build && npm start", "test": "node --test"},
+  "dependencies": {"express": "^5.1.0", "react": "18.3.1", "react-dom": "18.3.1", "chart.js": "^4.4.9", "swiper": "^11.2.8", "dotenv": "^16.5.0", "esbuild": "^0.25.5"}
+}
